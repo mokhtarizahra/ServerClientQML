@@ -52,3 +52,24 @@ make      # (or nmake / mingw32-make on Windows)
 
 # Run the application
 ./ServerClientQML # or ServerClientQML.exe on Windows
+📂 Project Structure
+text
+ServerClientQML/
+├── main.cpp                 # Entry point, links C++ backend to QML
+├── main.qml                 # Main QML user interface
+├── ServerClientQML.pro      # qmake configuration
+├── qml.qrc                  # QML resources
+│
+├── Server Logic/
+│   ├── server.cpp           # Server socket implementation
+│   └── server.h             # Server class definition
+│
+└── Client Logic/
+    ├── client.cpp           # Client socket implementation
+    └── client.h             # Client class definition
+👤 Author
+Zahra Mokhtari
+GitHub: @mokhtarizahra
+
+📄 License
+This project is provided under the terms included in the LICENSE file.
